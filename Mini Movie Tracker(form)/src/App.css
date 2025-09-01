@@ -1,0 +1,49 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f0f0f;
+  color: #f1f1f1;
+  text-align: center;
+  display: flex;
+}
+
+/* Contenedor principal */
+
+/* Encabezados */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #61dafb; /* azul tipo React */
+}
+
+p {
+  margin-bottom: 2rem;
+  color: #aaa;
+}
+
+/* Barra de búsqueda */
+input[type="text"] {
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-right: 0.5rem;
+  width: 250px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #61dafb;
+  color: #0f0f0f;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #21a1f1;
+}
